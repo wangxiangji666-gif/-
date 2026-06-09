@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm project files
+.idea/
+
+# Local game runtime data
+plane_battle_save.json
+
+# Generated previews and temporary visual drafts
+assets/preview/
+
+# OS files
+.DS_Store
+Thumbs.db
